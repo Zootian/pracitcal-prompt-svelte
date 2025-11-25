@@ -1,0 +1,50 @@
+# Package managers
+package-lock.json
+bun.lock
+bun.lockb
+
+# Node.js dependencies
+node_modules
+
+# Output
+.output
+.vercel
+.netlify
+.wrangler
+/.svelte-kit
+/build
+/dist
+
+# IDE and OS files
+.DS_Store
+.idea
+.vscode
+Thumbs.db
+
+# Env
+.env
+.env.*
+!.env.example
+!.env.test
+
+# Vite
+vite.config.js.timestamp-*
+vite.config.ts.timestamp-*
+
+# TypeScript
+*.tsbuildinfo
+
+# Coverage data
+/coverage
+
+# Optional eslint cache
+.eslintcache
+
+# Optional npm cache directory
+/.npm
+
+# Logs and temporary files
+*.log
+npm-debug.log*
+bun-debug.log*
+/tmp
